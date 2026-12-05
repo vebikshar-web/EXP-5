@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |Vebiksha R | **Reg. No.:** |26017106 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |03/12/2026 | **Batch / Section:** |26ODJ153|
 
 ---
 
@@ -60,14 +60,15 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 ## CIRCUIT DIAGRAM
 
 ### A. Line regulation
+<img width="992" height="443" alt="WhatsApp Image 2026-12-05 at 8 44 42 PM" src="https://github.com/user-attachments/assets/5b5bb3cd-519e-48ee-bb6e-767302538899" />
 
-*[ Insert the line regulation circuit diagram here ]*
 
 **Figure 1:** Zener voltage regulator – line regulation
 
 ### B. Load regulation
 
-*[ Insert the load regulation circuit diagram here ]*
+<img width="969" height="495" alt="z  load" src="https://github.com/user-attachments/assets/8ee67d5a-aa10-43c2-bfe1-596baf58f332" />
+
 
 **Figure 2:** Zener voltage regulator – load regulation
 
@@ -77,43 +78,18 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ### A. Line regulation – simulation
 
-*[ Paste the Proteus line regulation simulation screenshot here ]*
+<img width="1078" height="485" alt="WhatsApp Image 2026-12-05 at 8 44 39 PM" src="https://github.com/user-attachments/assets/3de7c31b-f773-420e-9cdc-e2dd71a10117" />
+
 
 **Figure 3:** Proteus simulation – line regulation
 
 ### B. Load regulation – simulation
 
-*[ Paste the Proteus load regulation simulation screenshot here ]*
+<img width="1080" height="441" alt="WhatsApp Image 2026-12-05 at 8 44 36 PM" src="https://github.com/user-attachments/assets/e76ed259-da43-402e-b4e9-baf089a1ecd9" />
+
 
 **Figure 4:** Proteus simulation – load regulation
 
-## TABULATION
-
-### A. Line regulation (RL = ________ Ω, constant)
-
-| S. No. | Input voltage Vin (V) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-
-### B. Load regulation (Vin = ________ V, constant; VNL = ________ V)
-
-| S. No. | Load resistance RL (Ω) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
 
 ## FORMULAE
 
